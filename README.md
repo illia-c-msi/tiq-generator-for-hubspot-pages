@@ -1,0 +1,1 @@
+# tiq-generator-for-hubspot-pages
